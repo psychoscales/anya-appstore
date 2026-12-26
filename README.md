@@ -1,5 +1,7 @@
 # anya-appstore
 
+> 所属产品：**[Anya工作台 · 私有部署的团队 AI 工作台](https://www.psychoscales.com/zh/anya)** · **[心尺科技 Psychoscales](https://www.psychoscales.com/zh)**
+
 一个极简的应用商店仓库（参考 1Panel appstore 的目录结构），用于被 `anya-backend` 读取并展示应用列表。
 
 当前包含：
